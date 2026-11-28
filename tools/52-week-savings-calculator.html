@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52 Week Savings Challenge Calculator — Tested Money</title>
+<meta name="description" content="52 week savings challenge calculator: enter a goal and a start month, get all 52 weekly deposits, the running total, and a printable one-page schedule. Free, no signup.">
+<link rel="canonical" href="https://mukullamba04.github.io/tested-money-tools/tools/52-week-savings-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="52 Week Savings Challenge Calculator — Tested Money">
+<meta property="og:description" content="Goal + start month → 52 deposits, running total, printable schedule. Free, no signup, nothing leaves your browser.">
+<meta property="og:url" content="https://mukullamba04.github.io/tested-money-tools/tools/52-week-savings-calculator.html">
+<link rel="stylesheet" href="/tested-money-tools/assets/site.css">
+</head>
+<body>
+<header class="site no-print">
+  <div class="wrap">
+    <a class="brand" href="/tested-money-tools/">Tested<em>Money</em> <span class="muted">· tools</span></a>
+    <nav class="site-nav">
+      <a href="/tested-money-tools/">Home</a>
+      <a href="/tested-money-tools/tools/">All tools</a>
+      <a href="https://weddinglens08.gumroad.com" rel="noopener">Store</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>52 Week Savings Challenge Calculator</h1>
+  <p class="lede">Enter a goal and a start month. Get all 52 weekly deposits, the running total, and a one-page schedule you can print and stick somewhere you will actually see it.</p>
+
+  <form id="form" class="no-print">
+    <div class="form-row">
+      <div class="field">
+        <label for="goal">Goal amount ($)</label>
+        <input type="number" id="goal" name="goal" min="1" step="0.01" placeholder="1000" required>
+      </div>
+      <div class="field">
+        <label for="startMonth">Week 1 starts in</label>
+        <select id="startMonth" name="startMonth"></select>
+        <div class="hint">Week 1 starts on the 1st; each week is 7 days later.</div>
+      </div>
+    </div>
+    <button type="submit" class="primary">Calculate my 52 weeks</button>
+  </form>
+
+  <div id="out"></div>
+
+  <h2>How the math works</h2>
+  <p>The classic challenge makes week n worth n units, so 52 weeks add up to 1 + 2 + … + 52 = 1,378 units. This calculator divides your goal by 1,378 to get the value of one unit, then week n deposits n times that, rounded to the cent. The front is deliberately tiny — week 1 is under a dollar for a $1,000 goal — because the point of the game is to start. Week 52 absorbs the rounding residue, so your total lands exactly on the goal rather than $999.94 or $1,000.07. The dates in the table are real dates, so you can put the big weeks in a reminder.</p>
+  <p class="aside">(Full disclosure: this used to be a spreadsheet. I kept rebuilding it for friends who started the challenge in different months, and a page that lives at a URL beats a spreadsheet you have to find.)</p>
+
+  <h2>A worked example</h2>
+  <p>Real numbers: a $1,000 goal starting December 2026. One week-point is worth $1,000 ÷ 1,378 = $0.73. Week 1 you save $0.73. Week 13 you are at $9.43 a week, with $66.04 in the bank. Week 26: $18.87 a week, $254.73 saved. Week 52 is $37.74, and the total lands exactly on $1,000.00. For this goal the rounding leftover happened to come out to zero; a $999.99 goal would shave a dime off week 52 instead. Either way the last week is the one that adjusts, and it is never more than a few cents.</p>
+
+  <div class="cta no-print">
+    <h3>The printable version</h3>
+    <p>If you would rather have this on paper: the <strong>52-Week Savings Challenge Planner</strong> is the same schedule pre-formatted for all 52 weeks — planned / actual / balance columns, and a start-month table for restarting mid-year. 25 pages, <strong>$5.99, one-time, printable</strong>.</p>
+    <a class="btn" href="https://weddinglens08.gumroad.com/l/jxzcwnl" rel="noopener">52-Week Savings Challenge Planner — $5.99</a>
+    <a class="btn secondary" href="https://weddinglens08.gumroad.com/l/fcqqro" rel="noopener">Free 5-page starter first</a>
+    <p class="small">New here? The free starter shows the style before you spend anything.</p>
+    <p class="small">Want to watch a money method get tested in public? I report the real numbers weekly — impressions, clicks, sales, $/hour. <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">Free →</a></p>
+  </div>
+
+  <div class="others no-print">
+    <strong>Other tools:</strong><br>
+    <a href="/tested-money-tools/tools/emergency-fund-calculator.html">Emergency Fund Stage Calculator</a>
+    <a href="/tested-money-tools/tools/debt-snowball-worksheet.html">Debt Snowball Worksheet</a>
+    <a href="/tested-money-tools/tools/dopamine-menu-builder.html">Dopamine Menu Builder</a>
+  </div>
+</main>
+
+<footer class="site no-print">
+  <div class="wrap">
+    <p>Built by <a href="https://weddinglens08.gumroad.com" rel="noopener">Tested Money</a> — I test money methods myself and publish the real numbers.</p>
+    <p>Weekly, in plain numbers: <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">https://garimas-newsletter.beehiiv.com</a></p>
+    <p class="fine">Every tool on this site runs entirely in your browser. What you type stays on this device. © 2026 Tested Money.</p>
+  </div>
+</footer>
+
+<script src="/tested-money-tools/assets/calc.js"></script>
+<script src="/tested-money-tools/assets/52-week.js"></script>
+</body>
+</html>

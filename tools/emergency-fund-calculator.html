@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Fund Stage Calculator — Tested Money</title>
+<meta name="description" content="Emergency fund stage calculator: enter your monthly savings and get dated milestones for $500, one, three, and six months of expenses. Free, in your browser, no signup.">
+<link rel="canonical" href="https://mukullamba04.github.io/tested-money-tools/tools/emergency-fund-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Emergency Fund Stage Calculator — Tested Money">
+<meta property="og:description" content="Monthly savings → dated milestones for $500, one, three, and six months of expenses. Free, no signup.">
+<meta property="og:url" content="https://mukullamba04.github.io/tested-money-tools/tools/emergency-fund-calculator.html">
+<link rel="stylesheet" href="/tested-money-tools/assets/site.css">
+</head>
+<body>
+<header class="site no-print">
+  <div class="wrap">
+    <a class="brand" href="/tested-money-tools/">Tested<em>Money</em> <span class="muted">· tools</span></a>
+    <nav class="site-nav">
+      <a href="/tested-money-tools/">Home</a>
+      <a href="/tested-money-tools/tools/">All tools</a>
+      <a href="https://weddinglens08.gumroad.com" rel="noopener">Store</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Emergency Fund Stage Calculator</h1>
+  <p class="lede">A number without a date is just a number. Tell this one what you can put away each month and it dates every stage — $500, one, three, six months — on a real calendar.</p>
+
+  <form id="form" class="no-print">
+    <div class="form-row">
+      <div class="field">
+        <label for="expenses">Monthly bills ($)</label>
+        <input type="number" id="expenses" name="expenses" min="1" step="0.01" placeholder="3200" required>
+        <div class="hint">What your bills actually total — rent, groceries, utilities, minimums.</div>
+      </div>
+      <div class="field">
+        <label for="current">Already saved ($)</label>
+        <input type="number" id="current" name="current" min="0" step="0.01" placeholder="800" value="0">
+      </div>
+      <div class="field">
+        <label for="monthly">Saved per month ($)</label>
+        <input type="number" id="monthly" name="monthly" min="0" step="0.01" placeholder="400" required>
+      </div>
+      <div class="field">
+        <label for="startMonth">First deposit in</label>
+        <select id="startMonth" name="startMonth"></select>
+      </div>
+    </div>
+    <button type="submit" class="primary">Date my stages</button>
+  </form>
+
+  <div id="out"></div>
+
+  <h2>How the math works</h2>
+  <p>Stage targets are n × your monthly bills — one, three, six months of the money you actually have to spend — plus a $500 starter that most guides skip and most emergencies test. Months needed is (target − already saved) ÷ your monthly deposit, rounded up, and the date is your start month plus that many. The first deposit is assumed to land in your start month. Interest is not counted: if the money sits in a high-yield account you will actually reach each date a little early, so read these as worst case. It also does not model income changes — if a raise lands in March, run it again with the new number.</p>
+
+  <h2>A worked example</h2>
+  <p>Real numbers: $3,200 in monthly bills, $800 already saved, $400 going in each month starting December 2026. The $500 starter is already behind you. One month of bills ($3,200) lands in <strong>May 2027</strong> — six deposits. Three months ($9,600) is <strong>September 2028</strong>. Six months ($19,200) is <strong>September 2030</strong>. The 46-deposit number for the full fund is the part of this exercise that hurts, which is exactly why the $500 stage exists: it is the one you can actually feel.</p>
+
+  <div class="cta no-print">
+    <h3>The habit on paper</h3>
+    <p>The <strong>52-Week Savings Challenge Planner</strong> is the paper version of this exact habit: a 52-week schedule with planned / actual columns and a running balance, so the number in your head becomes a column you can check every week. 25 pages, <strong>$5.99, one-time, printable</strong>.</p>
+    <a class="btn" href="https://weddinglens08.gumroad.com/l/jxzcwnl" rel="noopener">52-Week Savings Challenge Planner — $5.99</a>
+    <a class="btn secondary" href="https://weddinglens08.gumroad.com/l/fcqqro" rel="noopener">Free 5-page starter first</a>
+    <p class="small">The stages above answer when; the planner is what keeps the deposits actually happening.</p>
+    <p class="small">Want to watch a money method get tested in public? I report the real numbers weekly — impressions, clicks, sales, $/hour. <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">Free →</a></p>
+  </div>
+
+  <div class="others no-print">
+    <strong>Other tools:</strong><br>
+    <a href="/tested-money-tools/tools/52-week-savings-calculator.html">52 Week Savings Challenge Calculator</a>
+    <a href="/tested-money-tools/tools/debt-snowball-worksheet.html">Debt Snowball Worksheet</a>
+    <a href="/tested-money-tools/tools/dopamine-menu-builder.html">Dopamine Menu Builder</a>
+  </div>
+</main>
+
+<footer class="site no-print">
+  <div class="wrap">
+    <p>Built by <a href="https://weddinglens08.gumroad.com" rel="noopener">Tested Money</a> — I test money methods myself and publish the real numbers.</p>
+    <p>Weekly, in plain numbers: <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">https://garimas-newsletter.beehiiv.com</a></p>
+    <p class="fine">Every tool on this site runs entirely in your browser. What you type stays on this device. © 2026 Tested Money.</p>
+  </div>
+</footer>
+
+<script src="/tested-money-tools/assets/calc.js"></script>
+<script src="/tested-money-tools/assets/emergency-fund.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debt Snowball Worksheet — Tested Money</title>
+<meta name="description" content="Debt snowball worksheet: type in your debts and get the snowball order, a month-by-month payoff plan, and the interest comparison against avalanche. Free, no signup.">
+<link rel="canonical" href="https://mukullamba04.github.io/tested-money-tools/tools/debt-snowball-worksheet.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Debt Snowball Worksheet — Tested Money">
+<meta property="og:description" content="Your debts → snowball order, payoff plan, and the interest comparison against avalanche. Free, no signup.">
+<meta property="og:url" content="https://mukullamba04.github.io/tested-money-tools/tools/debt-snowball-worksheet.html">
+<link rel="stylesheet" href="/tested-money-tools/assets/site.css">
+</head>
+<body>
+<header class="site no-print">
+  <div class="wrap">
+    <a class="brand" href="/tested-money-tools/">Tested<em>Money</em> <span class="muted">· tools</span></a>
+    <nav class="site-nav">
+      <a href="/tested-money-tools/">Home</a>
+      <a href="/tested-money-tools/tools/">All tools</a>
+      <a href="https://weddinglens08.gumroad.com" rel="noopener">Store</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Debt Snowball Worksheet</h1>
+  <p class="lede">Type in your debts and get the snowball order, a month-by-month payoff plan, and the honest interest comparison against avalanche — the method the math prefers and most people still don't use.</p>
+
+  <form id="form" class="no-print">
+    <div class="scroll-table" style="margin:14px 0">
+      <table class="data" style="border-radius:10px">
+        <thead>
+          <tr><th>Debt</th><th class="num">Balance ($)</th><th class="num">Min payment ($)</th><th class="num">APR (%)</th><th></th></tr>
+        </thead>
+        <tbody id="debts"></tbody>
+      </table>
+    </div>
+    <div class="form-row">
+      <button type="button" id="addDebt" class="ghost">+ add debt</button>
+      <div class="field" style="max-width:220px">
+        <label for="extra">Extra per month ($)</label>
+        <input type="number" id="extra" min="0" step="0.01" placeholder="150" value="0">
+        <div class="hint">The money on top of all minimums. $0 is fine — you'll see the baseline.</div>
+      </div>
+    </div>
+    <button type="submit" class="primary">Sort my snowball</button>
+  </form>
+
+  <div id="out"></div>
+
+  <h2>How the math works</h2>
+  <p>Snowball pays debts smallest-balance-first, ignoring interest rate. Avalanche pays highest-APR-first. This worksheet runs both as month-by-month simulations: interest accrues monthly (APR ÷ 12), every open debt pays its minimum, and the target debt takes the minimum plus your extra plus any minimums freed when a debt dies — the leftover from the killing blow carries into the next month. The two plans spend the same total money; only the sequence differs. If a debt's interest exceeds what the plan pays it, the worksheet says "unpayable" instead of spinning forever — the fix is always more money on the target or a lower rate. Ties on balance go to the lower APR, because the math doesn't hate you.</p>
+
+  <h2>A worked example</h2>
+  <p>The example I ran through it: a $600 store card at 8%, a $2,350 credit card at 26%, a $3,500 student loan at 4.5%, a $4,200 car loan at 6.9%, with $150 extra a month on top of the $315 in minimums. Snowball order: store card, credit card, student loan, car loan. The store card is gone in <strong>month 4</strong> — a real, statement-confirmed win nine months before the first avalanche payoff, which takes out the credit card in month 13. Avalanche still finishes two months sooner (36 vs 38) and saves <strong>$264.22</strong> in interest over the life of the payoff. People argue about these methods because both halves of that trade are true: one buys math, the other buys momentum.</p>
+
+  <div class="cta no-print">
+    <h3>The worksheet on paper</h3>
+    <p><strong>Page 19 of the 52-Week Savings Challenge Planner</strong> is a full debt snowball worksheet — the same table, with a month-by-month payoff log you fill in as debts die. 25 pages total, <strong>$5.99, one-time, printable</strong>.</p>
+    <a class="btn" href="https://weddinglens08.gumroad.com/l/jxzcwnl" rel="noopener">52-Week Savings Challenge Planner — $5.99</a>
+    <a class="btn secondary" href="https://weddinglens08.gumroad.com/l/fcqqro" rel="noopener">Free 5-page starter first</a>
+    <p class="small">The planner's log column is for the month a debt hits $0. That's the part the screen can't give you.</p>
+    <p class="small">Want to watch a money method get tested in public? I report the real numbers weekly — impressions, clicks, sales, $/hour. <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">Free →</a></p>
+  </div>
+
+  <div class="others no-print">
+    <strong>Other tools:</strong><br>
+    <a href="/tested-money-tools/tools/52-week-savings-calculator.html">52 Week Savings Challenge Calculator</a>
+    <a href="/tested-money-tools/tools/emergency-fund-calculator.html">Emergency Fund Stage Calculator</a>
+    <a href="/tested-money-tools/tools/dopamine-menu-builder.html">Dopamine Menu Builder</a>
+  </div>
+</main>
+
+<footer class="site no-print">
+  <div class="wrap">
+    <p>Built by <a href="https://weddinglens08.gumroad.com" rel="noopener">Tested Money</a> — I test money methods myself and publish the real numbers.</p>
+    <p>Weekly, in plain numbers: <a href="https://garimas-newsletter.beehiiv.com" rel="noopener">https://garimas-newsletter.beehiiv.com</a></p>
+    <p class="fine">Every tool on this site runs entirely in your browser. What you type stays on this device. © 2026 Tested Money.</p>
+  </div>
+</footer>
+
+<script src="/tested-money-tools/assets/calc.js"></script>
+<script src="/tested-money-tools/assets/debt-snowball.js"></script>
+</body>
+</html>
