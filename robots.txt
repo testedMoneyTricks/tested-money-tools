@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mukullamba04.github.io/tested-money-tools/sitemap.xml
+Sitemap: https://testedMoneyTricks.github.io/tested-money-tools/sitemap.xml
